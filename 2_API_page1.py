@@ -21,6 +21,7 @@ response.raise_for_status()
 
 # 3. แปลงข้อมูล JSON ที่ได้กลับมาเป็น List ของ Python
 payload = response.json()
+print(f"Type of payload: {type(payload)}")
 
 # 4. ลองแสดงผลลัพธ์ออกทางหน้าจอ Terminal
 print(f"ดึงข้อมูลสำเร็จ! พบข้อมูลทั้งหมด {len(payload)} รายการ\n")
